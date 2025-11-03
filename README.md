@@ -33,6 +33,7 @@
 
 ### Topic: Detection
 
+* [The art and science of effective security storytelling](https://redcanary.com/blog/threat-detection/detection-engineering-storytelling/)
 * [Artificial authentication: Understanding and observing Azure OpenAI abuse](https://redcanary.com/blog/threat-detection/azure-openai-abuse/)
 * [When MFA isn’t an option: The legacy of ROPC](https://redcanary.com/blog/ropc-legacy-authentication/)
 * [Better know a data source: Antimalware Scan Interface](https://redcanary.com/blog/amsi/)

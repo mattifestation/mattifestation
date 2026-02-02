@@ -41,19 +41,18 @@
 * [Diary of a Detection Engineer: Babysitting child processes](https://redcanary.com/blog/child-processes/)
 * [The why, what, and how of threat research](https://redcanary.com/blog/threat-research-questions/)
 * [Testing adversary technique variations with AtomicTestHarnesses](https://redcanary.com/blog/introducing-atomictestharnesses/)
-* [What is it that Makes a Microsoft Executable a Microsoft Executable? An Attacker’s and a Defender’s Perspective](https://posts.specterops.io/what-is-it-that-makes-a-microsoft-executable-a-microsoft-executable-b43ac612195e)
-* [Working With Sysmon Configurations Like a Pro Through Better Tooling](https://posts.specterops.io/working-with-sysmon-configurations-like-a-pro-through-better-tooling-be7ad7f99a47)
+* [What is it that Makes a Microsoft Executable a Microsoft Executable? An Attacker’s and a Defender’s Perspective](https://mattifestation.medium.com/what-is-it-that-makes-a-microsoft-executable-a-microsoft-executable-b43ac612195e)
+* [Working With Sysmon Configurations Like a Pro Through Better Tooling](https://mattifestation.medium.com/working-with-sysmon-configurations-like-a-pro-through-better-tooling-be7ad7f99a47)
 
 ### Topic: Windows Defender Application Control (WDAC)
 
 * [Steering clear of bad drivers: How to apply Microsoft's recommended driver block rules](https://redcanary.com/blog/ms-driver-block-rules/)
 * [Windows Defender Application Control (WDAC) Updates in 20H2 and Building a Simple, Secure Windows-only Policy](https://mattifestation.medium.com/windows-defender-application-control-wdac-updates-in-20h2-and-building-a-simple-secure-4fd4ee86de4)
-* [Arbitrary, Unsigned Code Execution Vector in Microsoft.Workflow.Compiler.exe](https://posts.specterops.io/arbitrary-unsigned-code-execution-vector-in-microsoft-workflow-compiler-exe-3d9294bc5efb)
-* [Application Whitelisting Bypass and Arbitrary Unsigned Code Execution Technique in winrm.vbs](https://posts.specterops.io/application-whitelisting-bypass-and-arbitrary-unsigned-code-execution-technique-in-winrm-vbs-c8c24fb40404)
-* [Threat Detection using Windows Defender Application Control (Device Guard) in Audit Mode](https://posts.specterops.io/threat-detection-using-windows-defender-application-control-device-guard-in-audit-mode-602b48cd1c11)
-* [Assessing the Effectiveness of Hash-based Application Whitelisting Blacklist Rules](https://posts.specterops.io/assessing-the-effectiveness-of-hash-based-application-whitelisting-blacklist-rules-fe1cb01975a9)
-* [Adventures in Extremely Strict Device Guard Policy Configuration Part 1 — Device Drivers](https://posts.specterops.io/adventures-in-extremely-strict-device-guard-policy-configuration-part-1-device-drivers-fd1a281b35a8)
-* [Bypassing Application Whitelisting with runscripthelper.exe](https://posts.specterops.io/bypassing-application-whitelisting-with-runscripthelper-exe-1906923658fc)
+* [Arbitrary, Unsigned Code Execution Vector in Microsoft.Workflow.Compiler.exe](https://mattifestation.medium.com/arbitrary-unsigned-code-execution-vector-in-microsoft-workflow-compiler-exe-3d9294bc5efbchnique-in-winrm-vbs-c8c24fb40404)
+* [Threat Detection using Windows Defender Application Control (Device Guard) in Audit Mode](https://mattifestation.medium.com/threat-detection-using-windows-defender-application-control-device-guard-in-audit-mode-602b48cd1c11)
+* [Assessing the Effectiveness of Hash-based Application Whitelisting Blacklist Rules](https://mattifestation.medium.com/assessing-the-effectiveness-of-hash-based-application-whitelisting-blacklist-rules-fe1cb01975a9)
+* [Adventures in Extremely Strict Device Guard Policy Configuration Part 1 — Device Drivers](https://mattifestation.medium.com/adventures-in-extremely-strict-device-guard-policy-configuration-part-1-device-drivers-fd1a281b35a8)
+* [Bypassing Application Whitelisting with runscripthelper.exe](https://mattifestation.medium.com/bypassing-application-whitelisting-with-runscripthelper-exe-1906923658fc)
 * [Exploiting PowerShell Code Injection Vulnerabilities to Bypass Constrained Language Mode](https://exploitmonday.blogspot.com/2017/08/exploiting-powershell-code-injection.html)
 * [Bypassing Device Guard with .NET Assembly Compilation Methods](https://exploitmonday.blogspot.com/2017/07/bypassing-device-guard-with-dotnet-methods.html)
 * [Updating Device Guard Code Integrity Policies](https://exploitmonday.blogspot.com/2016/12/updating-device-guard-code-integrity.html)
@@ -68,28 +67,24 @@
 ### Topic: Code Signing
 
 * [Does signed mean trusted? The Mimikatz dilemma](https://redcanary.com/blog/signed-mimikatz/)
-* [Subverting X509Certificate.Equals in .NET](https://posts.specterops.io/subverting-x509certificate-equals-in-net-92b97d1ae59b)
-* [Code Signing Certificate Cloning Attacks and Defenses](https://posts.specterops.io/code-signing-certificate-cloning-attacks-and-defenses-6f98657fc6ec)
+* [Subverting X509Certificate.Equals in .NET](https://mattifestation.medium.com/subverting-x509certificate-equals-in-net-92b97d1ae59b)
+* [Code Signing Certificate Cloning Attacks and Defenses](https://mattifestation.medium.com/code-signing-certificate-cloning-attacks-and-defenses-6f98657fc6ec)
 * [Application of Authenticode Signatures to Unsigned Code](https://exploitmonday.blogspot.com/2017/08/application-of-authenticode-signatures.html)
 
 ### Topic: Windows Tradecraft
 
-* [Abusing PowerShell Desired State Configuration for Lateral Movement](https://posts.specterops.io/abusing-powershell-desired-state-configuration-for-lateral-movement-ca42ddbe6f06)
+* [Abusing PowerShell Desired State Configuration for Lateral Movement](https://mattifestation.medium.com/abusing-powershell-desired-state-configuration-for-lateral-movement-ca42ddbe6f06)
 * [Writing Optimized Windows Shellcode in C](https://exploitmonday.blogspot.com/2013/08/writing-optimized-windows-shellcode-in-c.html)
 * [Windows RT ARMv7-based Shellcode Development](https://exploitmonday.blogspot.com/2013/07/WinRT-ARM-Shellcode.html)
 * [Windows File Confusion: Masquerading Unsigned Binaries as Signed Ones](https://exploitmonday.blogspot.com/2013/02/WindowsFileConfusion.html)
 
 ### Topic: Reverse Engineering
 
-* [Security Descriptor Auditing Methodology: Investigating Event Log Security](https://posts.specterops.io/security-descriptor-auditing-methodology-investigating-event-log-security-d64f4289965d)
-* [Antimalware Scan Interface Detection Optics Analysis Methodology: Identification and Analysis of AMSI for WMI](https://posts.specterops.io/antimalware-scan-interface-detection-optics-analysis-methodology-858c37c38383)
-* [Data Source Analysis and Dynamic Windows RE using WPP and TraceLogging](https://posts.specterops.io/data-source-analysis-and-dynamic-windows-re-using-wpp-and-tracelogging-e465f8b653f7)
-* [Documenting and Attacking a Windows Defender Application Control Feature the Hard Way — A Case Study in Security Research Methodology](https://posts.specterops.io/documenting-and-attacking-a-windows-defender-application-control-feature-the-hard-way-a-case-73dd1e11be3a)
-* [mavinject.exe Functionality Deconstructed](https://posts.specterops.io/mavinject-exe-functionality-deconstructed-c29ab2cf5c0e)
-
-### Topic: Miscellaneous
-
-* [Improving Infosec (or any Community/Industry) in One Simple but Mindful Step](https://mattifestation.medium.com/improving-infosec-or-any-community-industry-in-one-simple-but-mindful-step-651e18296f9)
+* [Security Descriptor Auditing Methodology: Investigating Event Log Security](https://mattifestation.medium.com/security-descriptor-auditing-methodology-investigating-event-log-security-d64f4289965d)
+* [Antimalware Scan Interface Detection Optics Analysis Methodology: Identification and Analysis of AMSI for WMI](https://mattifestation.medium.com/antimalware-scan-interface-detection-optics-analysis-methodology-858c37c38383)
+* [Data Source Analysis and Dynamic Windows RE using WPP and TraceLogging](https://mattifestation.medium.com/data-source-analysis-and-dynamic-windows-re-using-wpp-and-tracelogging-e465f8b653f7)
+* [Documenting and Attacking a Windows Defender Application Control Feature the Hard Way — A Case Study in Security Research Methodology](https://mattifestation.medium.com/documenting-and-attacking-a-windows-defender-application-control-feature-the-hard-way-a-case-73dd1e11be3a)
+* [mavinject.exe Functionality Deconstructed](https://mattifestation.medium.com/mavinject-exe-functionality-deconstructed-c29ab2cf5c0e)
 
 ## Attributed CVEs
 

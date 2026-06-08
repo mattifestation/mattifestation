@@ -33,6 +33,8 @@
 
 ### Topic: Detection
 
+* [Investigating suspicious AI workflows in Microsoft Entra Agent ID: Assistive agents](https://redcanary.com/blog/threat-detection/entra-id-ai-workflows-assistive-agents/)
+* [Investigating suspicious AI workflows in Microsoft Entra Agent ID: Agent's user account](https://redcanary.com/blog/threat-detection/entra-id-ai-workflows-teams/)
 * [Investigating suspicious AI workflows in Microsoft Entra Agent ID: Autonomous agents](https://redcanary.com/blog/threat-detection/entra-id-ai-workflows/)
 * [The art and science of effective security storytelling](https://redcanary.com/blog/threat-detection/detection-engineering-storytelling/)
 * [Artificial authentication: Understanding and observing Azure OpenAI abuse](https://redcanary.com/blog/threat-detection/azure-openai-abuse/)

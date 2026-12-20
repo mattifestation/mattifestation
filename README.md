@@ -31,6 +31,10 @@
 
 ## Blog Posts
 
+### Topic: Cloud/Identity/AI Tradecraft/Vulnerabilities
+
+* [Grant HAL Access to the Pod Door? Illicit Consent Grants in the Age of AI](https://www.beyondtrust.com/blog/entry/consent-phishing-mcp-servers)
+
 ### Topic: Detection
 
 * [Investigating suspicious AI workflows in Microsoft Entra Agent ID: Assistive agents](https://redcanary.com/blog/threat-detection/entra-id-ai-workflows-assistive-agents/)
